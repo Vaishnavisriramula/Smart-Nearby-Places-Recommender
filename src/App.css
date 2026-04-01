@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}
+
+.moods button {
+  margin: 8px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #ddd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.moods button:hover {
+  background: #bbb;
+}
+
+.moods .active {
+  background: #6366f1;
+  color: white;
+}
+
+.primary {
+  margin: 10px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #4f46e5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.primary:hover {
+  background: #4338ca;
+}
+
+.selected {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.location {
+  font-size: 14px;
+  color: #555;
+}
+
+.results {
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
